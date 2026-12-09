@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LaporPJU Bandar Lampung
 
 Sistem informasi pelaporan dan pemantauan Penerangan Jalan Umum (PJU) di Kota Bandar Lampung.
@@ -82,3 +83,7 @@ docker compose down -v               # hapus container DAN data (reset database)
 - Peta memakai tile OpenStreetMap dan CARTO, jadi browser perlu internet.
 - `init.sql` hanya dijalankan saat volume `db_data` masih kosong.
 - Jangan mengunggah file `.env` ke GitHub (sudah diabaikan oleh `.gitignore`).
+=======
+# laporpju-uap
+Sistem pelaporan dan pemantauan lampu Penerangan Jalan Umum (PJU) Kota Bandar Lampung
+>>>>>>> d12248a6994a49a9a418ea80503e90aec9d51570
